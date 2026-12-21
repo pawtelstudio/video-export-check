@@ -35,6 +35,12 @@ Supported preview: modern desktop Chrome. Safari, Firefox, Edge, physical mobile
 
 ## Project authorship
 
-**Agnieszka Pawtel / Pawtel Studio** - project concept, requirements, product direction, visual identity and release decisions. **OpenAI Codex** - software implementation, UI, automated checks and documentation. The live checker uses deterministic local code, not an AI service.
+**Challenge.** A video may meet the selected requirements of one platform and fail another. Creators need a clear technical review before delivery, including checks against their own brief.
+
+**My role.** Agnieszka Pawtel / Pawtel Studio - project concept, requirements, product direction, visual identity and release decisions.
+
+**AI contribution.** OpenAI Codex - software implementation, UI, automated checks and documentation. The live checker uses deterministic local code, not an AI service.
+
+**Result and validation.** A working public showcase with local MP4/MOV checks, synthetic A/B examples and downloadable reports. See [release and validation](#release-and-validation) for tested environments and outstanding checks.
 
 This is a limited public showcase, not a distribution of the internal development archive or a client deployment. [Use and credits](USE-AND-CREDITS.md). [Explore Pawtel Studio](https://github.com/pawtelstudio).
