@@ -8,6 +8,6 @@ The Pawtel Studio name, wordmark and visual identity are not licensed for rebran
 
 **Credits:** Agnieszka Pawtel / Pawtel Studio directed the product concept, delivery requirements, privacy priorities and brand. OpenAI Codex implemented the software, interface, synthetic checks and documentation. The app contains synthetic example clips, not client footage.
 
-**Font:** Nunito, Copyright 2014 The Nunito Project Authors, is bundled under the [SIL Open Font License 1.1](OFL.txt). Its terms remain unchanged. The same licence text is included in the portable HTML.
+**Font:** Nunito, Copyright 2014 The Nunito Project Authors, is bundled under the [SIL Open Font License 1.1](licenses/Nunito-OFL.txt). Its terms remain unchanged. The same licence text is included in the portable HTML.
 
 Project status: public showcase, no general open-source licence selected. The app performs selected technical checks only. Verify results and destination requirements before relying on them.
