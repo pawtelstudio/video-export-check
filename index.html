@@ -2,7 +2,7 @@
 <html lang="en"><head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-uKlOlGINs1ftczyw+E1mqu+5e+6N9LQGebIxPCe4JDc='; style-src 'unsafe-inline'; font-src data:; img-src data:; media-src data: blob:; worker-src blob:; connect-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-DFTq2xnNB9Si3OMmE64ozcSszsIMNUEqfbd/279xvv8='; style-src 'unsafe-inline'; font-src data:; img-src data:; media-src data: blob:; worker-src blob:; connect-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'">
 <meta name="referrer" content="no-referrer">
 <meta http-equiv="x-dns-prefetch-control" content="off">
 <meta name="theme-color" content="#FBF6F0">
@@ -353,7 +353,7 @@ input[aria-invalid=true]:focus{border-color:#ac3d25}
 <section class="after"><div><svg><use href="#lock"/></svg><span><b>Private by design.</b> Your video stays on this device.</span></div>
 <button id="sources" class="plain teal">Platform guide <svg><use href="#arrow"/></svg></button></section>
 </main>
-<footer><span>Agnieszka Pawtel / Pawtel Studio</span><span>v0.3.2 · Built with OpenAI Codex</span></footer>
+<footer><span>Pawtel Studio</span><span>v0.3.2 · Built with OpenAI Codex</span></footer>
 </div>
 <dialog id="dialog" aria-labelledby="helpTitle"><div class="line"><h2 id="helpTitle">Quick guide</h2><button class="outline" id="close" autofocus>Close</button></div>
 <section id="instructions">
@@ -373,7 +373,7 @@ input[aria-invalid=true]:focus{border-color:#ac3d25}
 <p>Platform links open external help pages only when selected. The checker sends no video or measurements to them. If you open the hosted demo, GitHub Pages logs visitor IP addresses for security. The portable HTML can be opened locally without loading the hosted site.</p></section>
 <section id="sourceInfo" hidden><p>Ordinary video posts · Sources reviewed on 21 December 2026. Checks run offline. Help links open online only when you choose them. Check for changes before delivery.</p><div id="platformList"></div>
 <p>Studio starting points are optional. Platform ranges stay active if you add an exact target. Instagram’s short-side test and LinkedIn’s average bitrate are interpretations. Account limits, codec support, rights and publishing outcomes need separate confirmation.</p></section>
-<details><summary>Credits and font licence</summary><p>Concept, delivery brief, privacy requirements and brand by Agnieszka Pawtel / Pawtel Studio. OpenAI Codex implemented the software, prepared tests, ran automated checks and drafted the documentation. Public showcase. You may run the unmodified app for your own video checks, including professional work. No general open-source or redistribution licence is offered for Pawtel Studio materials. The Pawtel Studio identity is not licensed for rebranding or endorsement. The bundled Nunito font retains its licence.</p><pre>Copyright 2014 The Nunito Project Authors (https://github.com/googlefonts/nunito)
+<details><summary>Credits and font licence</summary><p>Concept, delivery brief, privacy requirements and brand by Pawtel Studio. OpenAI Codex implemented the software, prepared tests, ran automated checks and drafted the documentation. Public showcase. You may run the unmodified app for your own video checks, including professional work. No general open-source or redistribution licence is offered for Pawtel Studio materials. The Pawtel Studio identity is not licensed for rebranding or endorsement. The bundled Nunito font retains its licence.</p><pre>Copyright 2014 The Nunito Project Authors (https://github.com/googlefonts/nunito)
 
 This Font Software is licensed under the SIL Open Font License, Version 1.1.
 This license is copied below, and is also available with a FAQ at:
@@ -1265,7 +1265,7 @@ function save(){
   tail.append($('extras').cloneNode(true),
     el('p','Your duration compares the video track. Platform limits use full playback. '+$('limits').textContent));
   if(report.source) tail.append(el('p','Ordinary posts · 21 December 2026. '+report.scope+' '+report.source));
-  root.append(tail);tail.append(el('p','Agnieszka Pawtel / Pawtel Studio · Implemented with OpenAI Codex. Selected technical checks only.'));
+  root.append(tail);tail.append(el('p','Pawtel Studio · Implemented with OpenAI Codex. Selected technical checks only.'));
   const head='<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src \'none\'; style-src \'unsafe-inline\'; base-uri \'none\'"><title>Video Export Check · Report</title>';
   const css='<style>body{margin:4%;font:16px/1.5 system-ui,sans-serif;color:#1f2a44}main{max-width:1070px;margin:auto;border-top:5px solid #ee7d21;padding-top:16px}table{width:100%;text-align:left;border-collapse:collapse;font-size:14px}td,th{padding:10px 6px;border-bottom:1px solid #bac2cc}small{display:block;font-weight:400}tr{break-inside:avoid}h1{margin:.4em 0;line-height:1.15}p{overflow-wrap:anywhere}b,.PASS{color:#00665e}.FAIL{color:#9e291c}.REVIEW{color:#845100}span{font-weight:bold}@media screen and (max-width:780px){table,th,td,tr,tbody{display:block}thead{display:none}tr{border-top:1px solid #aaa;padding:12px 0}td,th{border:none;padding:2px}td:not(:empty):before{content:attr(data-col) " · ";color:#46536d}}@media print{body{margin:0}body,table{font-size:10pt}td,th{padding:6px 4px}}</style>';
   const metricsCSS='<style>dl{background:#edf7f6;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;padding:14px}dt{font-weight:bold;font-size:12px;color:#076159}dd{font-size:14px;overflow-wrap:anywhere;margin:2px 0}dd small{color:#536079;font-size:11px}@media screen and (max-width:760px){dl{grid-template-columns:repeat(2,minmax(0,1fr))}}@media print{dl{padding:5px}dd{font-size:9pt}dd small{font-size:8pt}h1{font-size:17pt}p{margin:8px 0}}</style>';

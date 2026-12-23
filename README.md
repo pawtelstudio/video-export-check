@@ -2,7 +2,7 @@
 
 **One export. Four platforms. Know what needs attention before you publish.**
 
-A lightweight, privacy-conscious video preflight tool by **Agnieszka Pawtel / Pawtel Studio**. Check a local MP4 or MOV against selected Instagram Reels, YouTube Shorts, TikTok and LinkedIn requirements, compare them with your own delivery brief, and save a shareable technical report.
+A lightweight, privacy-conscious video preflight tool by **[Pawtel Studio](https://github.com/pawtelstudio)**. Check a local MP4 or MOV against selected Instagram Reels, YouTube Shorts, TikTok and LinkedIn requirements, compare them with your own delivery brief, and save a shareable technical report.
 
 **[Try the live demo](https://pawtelstudio.github.io/video-export-check/)** · [Download the portable HTML](https://github.com/pawtelstudio/video-export-check/raw/refs/heads/main/index.html) · [Privacy](PRIVACY.md)
 
@@ -37,7 +37,7 @@ Supported preview: modern desktop Chrome. Safari, Firefox, Edge, physical mobile
 
 **Challenge.** A video may meet the selected requirements of one platform and fail another. Creators need a clear technical review before delivery, including checks against their own brief.
 
-**My role.** Agnieszka Pawtel / Pawtel Studio - project concept, requirements, product direction, visual identity and release decisions.
+**Studio role.** Pawtel Studio - project concept, requirements, product direction, visual identity and release decisions.
 
 **AI contribution.** OpenAI Codex - software implementation, UI, automated checks and documentation. The live checker uses deterministic local code, not an AI service.
 
