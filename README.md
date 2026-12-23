@@ -39,7 +39,7 @@ Supported preview: modern desktop Chrome. Safari, Firefox, Edge, physical mobile
 
 **Studio role.** Pawtel Studio - project concept, requirements, product direction, visual identity and release decisions.
 
-**AI contribution.** OpenAI Codex - software implementation, UI, automated checks and documentation. The live checker uses deterministic local code, not an AI service.
+**AI contribution.** AI tools - software implementation, UI, automated checks and documentation. The live checker uses deterministic local code, not an AI service.
 
 **Result and validation.** A working public showcase with local MP4/MOV checks, synthetic A/B examples and downloadable reports. See [release and validation](#release-and-validation) for tested environments and outstanding checks.
 
